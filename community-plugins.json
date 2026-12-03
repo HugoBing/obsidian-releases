@@ -77852,5 +77852,12 @@
     "author": "Nolan",
     "description": "Give every vault its own Windows taskbar group, custom icon, and pin-to-taskbar relaunch shortcut. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nolandrago/obsidian-taskbar-vaults"
+  },
+  {
+    "id": "journal-flow",
+    "name": "Journal Flow",
+    "author": "提狐灌饼",
+    "description": "Insert time blocks, copy Obsidian links, and browse a filterable journal timeline.",
+    "repo": "HugoBing/journal-flow"
   }
 ]
